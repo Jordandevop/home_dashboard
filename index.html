@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Home Dashboard</title>
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <header class="top-bar">
+            <div class="top-bar-left">
+                <img src="./images/logoIntelly.svg" alt="logo Intelly" class="logo" />
+                <div class="search-wrapper">
+                    <input type="text" placeholder="Search" />
+                    <img src="./images/loupe.svg" alt="loupe de recherche" class="icon-search" />
+                </div>
+            </div>
+            <div class="top-bar-right">
+                <img src="./images/burger.svg" alt="burger" class="icon-burger" />
+                <span class="username">Delicious Burger</span>
+                <img src="./images/chevron_down.svg" alt="chevron bas" class="icon-chevron" />
+                <img src="./images/Notif Icon.svg" alt="icone notification" class="icon-notif" />
+            </div>
+        </header>
+
+        <aside class="sidebar">
+
+            <nav>
+                <ul>
+                    <li class="section-title">Menu</li>
+                    <li><a href="#" class="active"><img src="./images/Dashboard.svg" alt="dashboard">Dashboard</a></li>
+                    <li><a href="#"><img src="./images/Box.svg" alt="box order">Order</a></li>
+                    <li><a href="#"><img src="./images/Vector.svg" alt="report">Report</a></li>
+                    <li><a href="#"><img src="./images/truck.svg" alt="truck">Track</a></li>
+                    <li><a href="#"><img src="./images/Group.svg" alt="maintenance">Maintenance</a></li>
+                    <li class="section-title">System</li>
+                    <li><a href="#"> <img src="./images/Folder.svg" alt="folder">Master Data</a></li>
+                    <li><a href="#"><img src="./images/User.svg" alt="">User</a></li>
+                    <li><a href="#"><img src="./images/role.svg" alt="role">Role</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <h1>Dashboard</h1>
+
+            <div class="cards">
+                <div class="card">
+                    <div class="left-card">
+                        <img src="./images/Group 339.svg" alt="truck">
+                    </div>
+                    <div class="right-card">
+                        <span class="top-text">2.409 <span class="pourcent"><i
+                                    class="fa-solid fa-arrow-up fa-xs"></i>2.1%</span></span>
+                        <span class="bottom-text">Jumlah Pemesan</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="left-card">
+                        <img src="./images/Group 338.svg" alt="truck">
+                    </div>
+                    <div class="right-card">
+                        <span class="top-text">69,9%</span>
+                        <span class="bottom-text">Pesanan Selesai</span>
+                    </div>
+
+
+                </div>
+                <div class="card">
+                    <div class="left-card">
+                        <img src="./images/Group 337.svg" alt="truck">
+                    </div>
+                    <div class="right-card">
+                        <span class="top-text">68,9%</span>
+                        <span class="bottom-text">KPI Driver</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="left-card">
+                        <img src="./images/Group 336.svg" alt="truck">
+                    </div>
+                    <div class="right-card">
+                        <span class="top-text">3.509</span>
+                        <span class="bottom-text">Total Customer</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-left-part">
+                    <div class="stat-header">
+                        <h2>Statistik Pemesanan</h2>
+                    </div>
+                </div>
+                <div class="stat-right-part">
+                    <div class="stat-header">
+                        <h2>Customer Pemesan Terbanyak</h2>
+                    </div>
+
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>
